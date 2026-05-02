@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="56" stroke="#0A6D41" stroke-width="8" fill="#F4F9F5"/>
+  <path d="M35 72 L45 47 H55 L65 72" stroke="#0A6D41" stroke-width="6" fill="none"/>
+  <path d="M81 51 L70 68 L60 51 L50 68" stroke="#0A6D41" stroke-width="6" fill="none"/>
+  <text x="60" y="93" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#0A6D41" font-weight="700">AU</text>
+</svg>

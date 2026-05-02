@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 215 50% 23%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 50% 23%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 50% 23%;
+
+    --primary: 354 85% 43%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 50% 25%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 20% 96%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 354 85% 95%;
+    --accent-foreground: 354 85% 35%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 91%;
+    --input: 220 15% 91%;
+    --ring: 354 85% 43%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 215 50% 23%;
+    --sidebar-primary: 354 85% 43%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 96%;
+    --sidebar-accent-foreground: 215 50% 23%;
+    --sidebar-border: 220 15% 91%;
+    --sidebar-ring: 354 85% 43%;
+
+    --score-excellent: 142 71% 45%;
+    --score-good: 48 96% 53%;
+    --score-poor: 0 84% 60%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(354, 85%, 43%), hsl(354, 70%, 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(215, 50%, 25%), hsl(215, 40%, 35%));
+    --gradient-hero: linear-gradient(135deg, hsl(215, 50%, 12%), hsl(215, 50%, 25%), hsl(354, 85%, 43%));
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.05);
+    --shadow-elevated: 0 10px 30px -10px hsl(215 50% 25% / 0.15);
+  }
+
+  .dark {
+    --background: 215 50% 8%;
+    --foreground: 0 0% 95%;
+    --card: 215 45% 12%;
+    --card-foreground: 0 0% 95%;
+    --popover: 215 45% 12%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 354 85% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 40% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 215 30% 18%;
+    --muted-foreground: 215 15% 60%;
+    --accent: 354 50% 20%;
+    --accent-foreground: 354 85% 70%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 30% 20%;
+    --input: 215 30% 20%;
+    --ring: 354 85% 50%;
+    --sidebar-background: 215 50% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 354 85% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 30% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 215 30% 20%;
+    --sidebar-ring: 354 85% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
