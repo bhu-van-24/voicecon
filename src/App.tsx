@@ -14,6 +14,7 @@ import Review from "./pages/Review.tsx";
 import ComprehensiveAnalysis from "./pages/ComprehensiveAnalysis.tsx";
 import Login from "./pages/Login.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import Verified from "./pages/Verified.tsx";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
         <AuthProvider>
           <Routes>
             <Route path="/login" element={<Login />} />
+            <Route path="/verified" element={<Verified />} />
             <Route path="/" element={<ProtectedRoute><Index /></ProtectedRoute>} />
             <Route path="/session" element={<ProtectedRoute><Session /></ProtectedRoute>} />
             <Route path="/essay" element={<ProtectedRoute><Essay /></ProtectedRoute>} />
